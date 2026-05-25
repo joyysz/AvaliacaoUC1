@@ -19,7 +19,7 @@
                        Margin="0,0,0,20" />
 
             <TextBlock Text="Distância da Entrega (em Km):" FontWeight="SemiBold" Margin="0,0,0,5" />
-            <TextBox x:Name="txtDistancia" Padding="8" Margin="0,0,0,15" Background="White" BorderBrush="#BDC3C7" />
+            <TextBox x:Name="txtDistancia" Padding="8" Margin="0,0,0,15" Background="White" BorderBrush="#BDC3C7"  />
 
             <TextBlock Text="Peso da Carga (em Kg):" FontWeight="SemiBold" Margin="0,0,0,5" />
             <TextBox x:Name="txtPeso" Padding="8" Margin="0,0,0,15" Background="White" BorderBrush="#BDC3C7" />
